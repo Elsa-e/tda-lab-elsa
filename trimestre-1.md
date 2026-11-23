@@ -2,6 +2,23 @@
 
 # Primer trimestre
 
+
+## 23/10 · Decisiones
+
+- **Apliación:** Thonny
+- **Entregado:** U1_A3-Decisiones-ElsaG.zip
+- **Qué hice:** 
+
+---
+
+### 19/10 · Variables y Operadores
+
+- **Aplicación:** Thonny
+- **Entregado:** U1_A2_VariablesYOperadores-ElsaG.zip
+- **Qué hice:** 
+
+---
+
 ### 13/10 · Mi equipo por dentro
 
 - **Aplicación:** — (destornillador)
