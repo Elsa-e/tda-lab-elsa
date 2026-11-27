@@ -29,7 +29,7 @@
 
 ---
 
-## 23/10 · Decisiones
+### 23/10 · Decisiones
 
 - **Apliación:** Thonny
 - **Entregado:** U1_A3-Decisiones-ElsaG.zip
