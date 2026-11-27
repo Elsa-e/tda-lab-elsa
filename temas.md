@@ -60,8 +60,8 @@ TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
 | Lo que tarda su señal en llegar | HORAS |
 | Años de viaje | AÑOS |
 
-![Imagen Voyager](Voyager spacecraft){: width="300"}
-*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+![Imagen Voyager](https://github.com/Elsa-e/tda-lab-elsa/blob/main/capturas/Voyager.webp){: width="300"}
+*PIE DE FOTO. Imagen: NASA , [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
 
