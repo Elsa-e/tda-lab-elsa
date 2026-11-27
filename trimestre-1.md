@@ -3,11 +3,37 @@
 # Primer trimestre
 
 
+---
+
+### 16/11 · Funciones
+
+- **Aplicación:** Thonny
+- **Entregado:** U1_A6-Funciones-ElsaG.zip
+- **Qué hice:** seguir las instrucciones para definir funciones y utilizarlas.
+
+---
+
+### 06/11 · Cadenas y listas
+
+- **Aplicación:** Thonny
+- **Entregado:** U1_A5-CadenasYListas-ElsaG.zip
+- **Qué hice:** seguir las instrucciones para hacer cadenas y listas.
+
+---
+
+### 23/10 · Repetición
+
+- **Aplicación:** Thonny
+- **Entregado:** U1_A4-Repetición-ElsaG.zip
+- **Qué hice:** seguir las instrucciones para hacer bucles y otras actividades.
+
+---
+
 ## 23/10 · Decisiones
 
 - **Apliación:** Thonny
 - **Entregado:** U1_A3-Decisiones-ElsaG.zip
-- **Qué hice:** 
+- **Qué hice:** seguir las instrucciones para utilizar el "if", "elif" y "else".
 
 ---
 
@@ -15,7 +41,7 @@
 
 - **Aplicación:** Thonny
 - **Entregado:** U1_A2_VariablesYOperadores-ElsaG.zip
-- **Qué hice:** 
+- **Qué hice:** seguir las instrucciones para hacer variables y operadores con valores asignados.
 
 ---
 
