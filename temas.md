@@ -46,3 +46,28 @@ Por todos estos descubrimientos hechos por la pionera de la informática, cada a
 Imagen: A E Chalon (1780-1860), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Watercolour,_Ada_Lovelace,_possibly_by_A_E_Chalon_(1780-1860),_(c1840)._25_x_18.3_cm.png)
 
 ---
+
+### 27/11 · Voyager 1
+
+TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
+[Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
+
+| Dato | Voyager 1 |
+|---|---|
+| Lanzamiento | DÍA, MES Y AÑO |
+| Distancia a la Tierra | KILÓMETROS |
+| Velocidad | KM/H |
+| Lo que tarda su señal en llegar | HORAS |
+| Años de viaje | AÑOS |
+
+![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+
+**Mi Disco de Oro 2026**
+
+- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
+- **En qué idioma:** IDIOMA.
+- **En qué formato:** FORMATO.
+
+---
+
