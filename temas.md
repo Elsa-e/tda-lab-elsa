@@ -50,24 +50,24 @@ Imagen: A E Chalon (1780-1860), [Wikimedia Commons](https://commons.wikimedia.or
 ### 27/11 · Voyager 1
 
 TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
-[voyager](wikipedia o la página donde los busque)
+[Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
 
 | Dato | Voyager 1 |
 |---|---|
-| Lanzamiento | DÍA, MES Y AÑO |
-| Distancia a la Tierra | KILÓMETROS |
-| Velocidad | KM/H |
-| Lo que tarda su señal en llegar | HORAS |
-| Años de viaje | AÑOS |
+| Lanzamiento | 5 de Septiembre de 1977 |
+| Distancia a la Tierra | 25.900 kilómetros, que son 173,14 UA |
+| Velocidad | 61.000 km/h |
+| Lo que tarda su señal en llegar | 24 horas |
+| Años de viaje | Lleva 49 años |
 
 ![Imagen Voyager](https://github.com/Elsa-e/tda-lab-elsa/blob/main/capturas/Voyager.webp){: width="300"}
 *PIE DE FOTO. Imagen: NASA , [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
-- **En qué idioma:** IDIOMA.
-- **En qué formato:** FORMATO.
+- **Lo que pondría:** Pondría una imagen de un paisaje bonito (por ejemplo, los lagos de Covadonga), como canción pondría   y como frase pondría: .
+- **En qué idioma:** En español.
+- **En qué formato:** La foto impresa, la canción en audio y la frase escrita.
 
 ---
 
