@@ -50,7 +50,7 @@ Imagen: A E Chalon (1780-1860), [Wikimedia Commons](https://commons.wikimedia.or
 ### 27/11 · Voyager 1
 
 TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
-[Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
+[voyager](wikipedia o la página donde los busque)
 
 | Dato | Voyager 1 |
 |---|---|
@@ -60,7 +60,7 @@ TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
 | Lo que tarda su señal en llegar | HORAS |
 | Años de viaje | AÑOS |
 
-![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+![Imagen Voyager](Voyager spacecraft){: width="300"}
 *PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
 
 **Mi Disco de Oro 2026**
