@@ -49,7 +49,9 @@ Imagen: A E Chalon (1780-1860), [Wikimedia Commons](https://commons.wikimedia.or
 
 ### 27/11 · Voyager 1
 
-TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
+La Voyager 1 es una sonda espacial lanzada por la NASA el 5 de septiembre de 1977 cuyo objetivo es estudiar el Sistema Solar exterior y el espacio interestelar más allá de la heliosfera del Sol. Esta sonda sobrevoló Júpiter, Saturno y Titán (la luna más grande de Saturno); además, estudió el clima, los campos magnéticos y los anillos de varios planetas y fue la primera sonda en proporcionar imágenes detalladas. 
+La Voyager 1 es ahora noticia ya que el 18 de noviembre de 2026 se convirtió en el primer objeto humano que alcanzó la distancia de un día luz(25900 millones de kilómetros) respecto a la Tierra.
+Como curiosidad, el 24 de mayo de 2005, la NASA declaró que la Voyager 1 había alcanzado, como primer objeto construido por el humano, la zona llamada frente de choque de terminación, y continuará viajando por la región conocida como heliofunda, la última frontera del sistema solar, próxima a la heliopausa.
 [Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
 
 | Dato | Voyager 1 |
@@ -65,9 +67,9 @@ TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** Pondría una imagen de un paisaje bonito (por ejemplo, los lagos de Covadonga), como canción pondría   y como frase pondría: .
+- **Lo que pondría:** Pondría una imagen de un paisaje bonito (por ejemplo, los lagos de Covadonga) y como canción pondría una que sea muy conocida en todo el mundo.
 - **En qué idioma:** En español.
-- **En qué formato:** La foto impresa, la canción en audio y la frase escrita.
+- **En qué formato:** La foto impresa y la canción en audio.
 
 ---
 
