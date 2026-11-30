@@ -62,7 +62,7 @@ Como curiosidad, el 24 de mayo de 2005, la NASA declaró que la Voyager 1 había
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | Lleva 49 años |
 
-![Imagen Voyager](https://github.com/Elsa-e/tda-lab-elsa/blob/main/capturas/Voyager.webp){: width="300"}
+![Imagen Voyager](capturas/Voyager.webp){: width="300"}
 *PIE DE FOTO. Imagen: NASA , [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
